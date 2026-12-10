@@ -1,9 +1,9 @@
 class NebulaAi < Formula
   desc "CLI/TUI for the nebula.gg AI task orchestration platform"
   homepage "https://github.com/agent-labs-dev/nebula-desktop"
-  url "https://app-assets.nebula.gg/cli/stable/v0.1.50/darwin-arm64/nebula-ai-v0.1.50-darwin-arm64.tar.gz"
-  version "0.1.50"
-  sha256 "aefbf69d009d7f1a93d7924b916e28ed9e5cfc304b1a84dece27b5cab29e42a3"
+  url "https://app-assets.nebula.gg/cli/stable/v0.1.51/darwin-arm64/nebula-ai-v0.1.51-darwin-arm64.tar.gz"
+  version "0.1.51"
+  sha256 "2039b2d0b8a4276f6a5dca99e8b3caf03315317c3fa855ab350854f075f96521"
   license "MIT"
 
   on_macos do
@@ -12,12 +12,12 @@ class NebulaAi < Formula
 
   on_linux do
     on_arm do
-      url "https://app-assets.nebula.gg/cli/stable/v0.1.50/linux-arm64/nebula-ai-v0.1.50-linux-arm64.tar.gz"
-      sha256 "75ffa42d6f381680c1df1fd66630d44d2ecae89818498eb16b99294dee5260f9"
+      url "https://app-assets.nebula.gg/cli/stable/v0.1.51/linux-arm64/nebula-ai-v0.1.51-linux-arm64.tar.gz"
+      sha256 "7171576e6dd6d51e5f2ee81b06aae55c93a830c4749cb015f44d36d685b5f7d2"
     end
     on_intel do
-      url "https://app-assets.nebula.gg/cli/stable/v0.1.50/linux-x64/nebula-ai-v0.1.50-linux-x64.tar.gz"
-      sha256 "844552f033b1199d1d3b2c3c2ea2cc4b8044574fe30b69e33b54951aef67562d"
+      url "https://app-assets.nebula.gg/cli/stable/v0.1.51/linux-x64/nebula-ai-v0.1.51-linux-x64.tar.gz"
+      sha256 "7bcb05b94d1a0b4cccc3810d7f9c11c191a26d4c6646d7a341de274708890e82"
     end
   end
 
